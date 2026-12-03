@@ -15,7 +15,7 @@
 
 ---
 
-Burin Research is an independent AI research lab focused on efficient language models, post-training, domain specialization and reproducible research. Instead of competing on parameter count, we study how far focused post-training, data work and evaluation can push existing open models on a single consumer-grade workstation, and we publish how we did it.
+Burin Research is an independent AI research lab focused on efficient language models, post-training, domain specialization and reproducible research. Instead of competing on parameter count, we study how far focused post-training, data work and evaluation can push existing open models, starting from a single consumer-grade workstation, and we publish how we did it.
 
 ## Research directions
 
@@ -40,10 +40,10 @@ Repositories will be opened here as they become reproducible.
 ## How we work
 
 - Every result states the base model, data, compute and evaluation used.
-- Negative results are published, not hidden.
+- Meaningful negative results are published alongside positive ones.
 - Configs, seeds and scripts ship with the claims they support.
 - Upstream model and dataset licenses are respected.
 
-## Hardware
+## Starting hardware
 
-One workstation: NVIDIA RTX 5060 Ti (16 GB) · AMD Ryzen 7 3700X · 64 GB RAM · Ubuntu 24.04 LTS.
+NVIDIA RTX 5060 Ti (16 GB) · AMD Ryzen 7 3700X · 64 GB RAM · Ubuntu 24.04 LTS.
